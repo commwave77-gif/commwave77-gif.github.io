@@ -135,6 +135,7 @@ button { font: inherit; cursor: pointer; }
 .eyebrow--light::before { background: linear-gradient(90deg, #a78bfa, #6d28d9); }
 
 h2 { font-size: clamp(1.85rem, 3.1vw, 2.7rem); }
+.nw { white-space: nowrap; }
 h3 { font-size: 1.2rem; line-height: 1.3; }
 
 .lead {
