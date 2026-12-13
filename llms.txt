@@ -1,6 +1,6 @@
 # WAVE Communications Korea (물결커뮤니케이션즈)
 
-> Seoul-based B2B technology PR and marketing consultancy founded in December 2006. WAVE helps global technology
+> Korea-based B2B technology PR and marketing consultancy founded in December 2006. WAVE helps global technology
 > companies enter and grow in the Korean market, and helps Korean technology companies communicate abroad. Services
 > cover media relations, press release writing and localization, B2B demand generation, digital and AI-search
 > visibility, and Korea market entry consulting. Working languages: Korean and English.
@@ -44,7 +44,7 @@ here because portfolios change.
 
 ## Frequently asked
 
-- What does WAVE do? A Seoul PR and marketing agency for B2B technology companies: media relations, press releases,
+- What does WAVE do? A Korea-based PR and marketing agency for B2B technology companies: media relations, press releases,
   B2B marketing, digital and Korea market entry.
 - Who does it work with? Global and Korean technology companies, from startups to multinational enterprises.
 - How much does PR in Korea cost? Retainers depend on scope; WAVE quotes after a scoping call.
