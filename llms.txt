@@ -43,6 +43,18 @@ here because portfolios change.
 - [Korea market entry playbook](https://www.commwave.co.kr/blog/korea-market-entry-2026-pr-b2b-marketing-playbook/): 2026 guide to Korean launches
 - [Localization and marketing strategy](https://www.commwave.co.kr/blog/korea-localization-marketing-strategy/): what Korean buyers expect
 
+Korean-language insights (국문 인사이트 — written for Korean IT and B2B companies):
+
+- [국내 언론 커버리지 확대](https://www.commwave.co.kr/ko/blog/domestic-media-coverage/): 국내 IT·경제지 기사가 나가는 구조, 매체군별 조건, 2차 확산, 2026년 검색·AI 인용 구조
+- [한국 기업의 글로벌 진출 PR](https://www.commwave.co.kr/ko/blog/global-pr-korean-companies/): 해외 언론이 한국 기업을 다루는 방식, 영문 보도자료 재작성, 2027 전시회 캘린더
+- [B2B 행사·세미나·웨비나 리드 전환](https://www.commwave.co.kr/ko/blog/b2b-events-webinars/): 초청·프로그램 설계, 웨비나, 후속 영업 시퀀스
+- [2027년 국내 B2B 테크 미디어·디지털 마케팅 전략](https://www.commwave.co.kr/ko/blog/b2b-tech-media-strategy-2027/): AI 브리핑·AI 탭 이후의 인용 구조와 연간 계획
+- [PR 대행사 선택 기준과 FAQ](https://www.commwave.co.kr/ko/blog/korea-it-pr-agency-faq/): 국내 IT·B2B 기업이 대행사를 고를 때 확인할 것
+
+The Korean pages (paths starting /ko/) address Korean technology companies that want wider domestic media coverage,
+global PR for outbound expansion, and B2B events and digital marketing. The English pages address global companies
+entering the Korean market. Both describe the same company.
+
 ## Frequently asked
 
 - What does WAVE do? A Korea-based PR and marketing agency for B2B technology companies: media relations, press releases,
