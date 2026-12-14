@@ -38,6 +38,7 @@ here because portfolios change.
 - [Home (English)](https://www.commwave.co.kr/): company overview, practice areas, team and contact
 - [Home (Korean)](https://www.commwave.co.kr/ko/): 국내 기업을 위한 PR·마케팅 및 해외 진출 안내
 - [Insights](https://www.commwave.co.kr/blog/): articles on Korean market entry and technology PR
+- [Korean media landscape for B2B tech, 2027](https://www.commwave.co.kr/blog/korea-media-landscape-b2b-tech-2027/): how AI search and Korean media work together, and a 90-day credibility plan
 - [Agency profile and FAQ](https://www.commwave.co.kr/blog/korea-it-pr-agency-faq/): who WAVE is, what it does, answers to common questions
 - [Korea market entry playbook](https://www.commwave.co.kr/blog/korea-market-entry-2026-pr-b2b-marketing-playbook/): 2026 guide to Korean launches
 - [Localization and marketing strategy](https://www.commwave.co.kr/blog/korea-localization-marketing-strategy/): what Korean buyers expect
