@@ -1073,6 +1073,62 @@ html[lang="ko"] .section-head h2, html[lang="ko"] h2 { letter-spacing: -0.035em;
 }
 .article-body .callout strong { color: var(--ink); }
 
+/* --- Article tables ------------------------------------------------------- */
+
+.article-body .table-wrap {
+  margin: 4px 0 28px;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  -webkit-overflow-scrolling: touch;
+}
+.article-body table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  font-size: .92rem;
+}
+.article-body caption {
+  caption-side: top;
+  text-align: left;
+  padding: 14px 16px 0;
+  font-size: .78rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.article-body thead th {
+  padding: 14px 16px;
+  text-align: left;
+  vertical-align: bottom;
+  background: var(--bg-soft);
+  color: var(--ink);
+  font-size: .82rem;
+  font-weight: 700;
+  letter-spacing: .01em;
+  border-bottom: 1px solid var(--line-strong);
+}
+.article-body tbody th {
+  padding: 13px 16px;
+  text-align: left;
+  vertical-align: top;
+  width: 20%;
+  color: var(--ink);
+  font-size: .9rem;
+  font-weight: 600;
+  border-bottom: 1px solid var(--line);
+}
+.article-body tbody td {
+  padding: 13px 16px;
+  vertical-align: top;
+  color: var(--slate);
+  font-size: .92rem;
+  line-height: 1.65;
+  border-bottom: 1px solid var(--line);
+}
+.article-body tbody tr:last-child th,
+.article-body tbody tr:last-child td { border-bottom: 0; }
+
 .faq-item { border-top: 1px solid var(--line); padding: 22px 0; }
 .faq-item:first-of-type { border-top: 0; }
 .faq-item h3 { margin: 0 0 8px; font-size: 1.02rem; }
