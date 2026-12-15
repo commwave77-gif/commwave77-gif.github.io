@@ -903,6 +903,16 @@ h3 { font-size: 1.2rem; line-height: 1.3; }
 .socials a:hover { background: rgba(255, 255, 255, .1); border-color: rgba(255, 255, 255, .4); color: #fff; }
 .socials svg { width: 16px; height: 16px; }
 
+.tb-verified {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 3px 6px;
+  background: #fff;
+  border-radius: 6px;
+  line-height: 0;
+}
+.tb-verified img { display: block; }
+
 .footer-col h4 {
   font-size: .72rem;
   font-weight: 700;
